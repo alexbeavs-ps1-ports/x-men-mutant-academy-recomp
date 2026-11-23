@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "x-men-mutant-academy-psx",
+  "name": "X-Men - Mutant Academy",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "x-men-mutant-academy-recomp",
+  "rom_identity": {
+    "crc32": [
+      "42734eb9"
+    ],
+    "md5": [
+      "3dcae46ab7f36f2256ab993e93b3d40e"
+    ],
+    "sha1": [
+      "29a258a82f1915e60fd41e2c7cdef40324d5baf7"
+    ],
+    "disc_serials": [
+      "SLUS-00774"
+    ],
+    "sizes": [
+      463289904
+    ],
+    "filenames": [
+      "X-Men - Mutant Academy (USA).cue",
+      "X-Men - Mutant Academy (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      12
+    ],
+    "disc_fps": [
+      "e823d7ac6f7876a55d53bbeb190ae8fc87fde2abbf41e2f78ee03406409a991a"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/x-men-mutant-academy-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "x-men-mutant-academy-*-windows-x64.zip",
+      "linux-x64": "x-men-mutant-academy-*-linux-x64.zip",
+      "macos-arm64": "x-men-mutant-academy-*-macos-arm64.zip",
+      "macos-x64": "x-men-mutant-academy-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "x_men_mutant_academy.exe",
+    "linux": "x_men_mutant_academy",
+    "macos": "x_men_mutant_academy"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/x-men-mutant-academy-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

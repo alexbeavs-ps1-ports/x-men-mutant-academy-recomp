@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "X-Men - Mutant Academy"
+id = "SLUS-00774"
+players = 1
+exe = "disc/SLUS_007.74"
+disc = "disc/X-Men - Mutant Academy (USA).cue"
+discs = ["disc/X-Men - Mutant Academy (USA).cue"]
+disc_serials = ["SLUS-00774"]
+load_address = "0x80010000"
+entry_pc = "0x80062774"
+text_size = "0x0008F000"
+stack_base = "0x801FFFFC"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "X-Men - Mutant Academy (USA) (Track 1).bin"
+cue_name = "X-Men - Mutant Academy (USA).cue"
+boot_exe = "SLUS_007.74"
+known_sizes = [463289904]
+known_md5 = [
+  "3dcae46ab7f36f2256ab993e93b3d40e",
+]
+known_sha1 = [
+  "29a258a82f1915e60fd41e2c7cdef40324d5baf7",
+]
+known_crc32 = [
+  "42734eb9",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "X-Men - Mutant Academy Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 12
+required_disc_fp = "e823d7ac6f7876a55d53bbeb190ae8fc87fde2abbf41e2f78ee03406409a991a"

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "X-Men - Mutant Academy",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "x-men-mutant-academy-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00774"
+  }
+}
